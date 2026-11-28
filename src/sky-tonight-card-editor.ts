@@ -233,6 +233,9 @@ export class SkyTonightNativeCardEditor extends LitElement {
             <option value="en">${this._translate("languages.en")}</option>
             <option value="hi">${this._translate("languages.hi")}</option>
             <option value="fr">${this._translate("languages.fr")}</option>
+            <option value="it">${this._translate("languages.it")}</option>
+            <option value="de">${this._translate("languages.de")}</option>
+            <option value="cs">${this._translate("languages.cs")}</option>
           </select>
         </div>
 

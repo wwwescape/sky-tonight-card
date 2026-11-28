@@ -138,5 +138,6 @@ export const de = {
     fr: "Französisch",
     it: "Italienisch",
     de: "Deutsch",
+    cs: "Tschechisch",
   },
 } as const;
