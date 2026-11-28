@@ -37,7 +37,7 @@
   showing up to 10 entries, looking about 18 months ahead.
 - **Customizable** — title, location, which objects and tabs to show, and every card color,
   all from the visual editor or YAML.
-- **Languages** — English, French, German, Hindi, and Italian, following your Home Assistant
+- **Languages** — English, French, German, Hindi, Italian and Czech, following your Home Assistant
   language by default.
 
 ## Installation
@@ -79,7 +79,7 @@ the visual editor, or configure it in YAML:
 | `lat`                 | number  | Home Assistant value | Observer latitude                                                           |
 | `lon`                 | number  | Home Assistant value | Observer longitude                                                          |
 | `elev`                | number  | `0`                  | Observer elevation, in metres above sea level                               |
-| `languageOverride`    | string  | Home Assistant value | Card language: `en`, `fr`, `de`, `hi`, or `it`                              |
+| `languageOverride`    | string  | Home Assistant value | Card language: `en`, `fr`, `de`, `hi`, `it` or `cs`                       |
 | `showTitle`           | boolean | `true`               | Show the card title                                                         |
 | `showSun`             | boolean | `true`               | Show the Sun                                                                |
 | `showMoonPhase`       | boolean | `true`               | Show the moon phase on the Moon's entry                                     |

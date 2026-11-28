@@ -3,6 +3,7 @@ import { hi } from "./hi";
 import { fr } from "./fr";
 import { it } from "./it";
 import { de } from "./de";
+import { cs } from "./cs";
 
 export type TranslationKey =
   | `card.${keyof typeof en.card}`
@@ -23,6 +24,7 @@ export const translations = {
   fr,
   it,
   de,
+  cs,
 } as const;
 
 export type LanguageCode = keyof typeof translations;

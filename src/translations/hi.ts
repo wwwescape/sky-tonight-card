@@ -138,5 +138,6 @@ export const hi = {
     fr: "फ़्रेंच",
     it: "इतालवी",
     de: "जर्मन",
+    cs: "चेक",
   },
 } as const;
