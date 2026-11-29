@@ -115,7 +115,9 @@ export declare const translations: {
             readonly elevationUnit: "meters";
             readonly languageOverride: "Language Override";
             readonly useHASetting: "Use HA Setting";
+            readonly showTitle: "Show title";
             readonly showSun: "Show Sun";
+            readonly showMoonPhase: "Show moon phase";
             readonly showBelowHorizon: "Show objects below horizon";
             readonly showConfiguration: "Show configuration";
             readonly showEclipses: "Show eclipses";
@@ -139,6 +141,7 @@ export declare const translations: {
             readonly fr: "French";
             readonly it: "Italian";
             readonly de: "German";
+            readonly cs: "Czech";
         };
     };
     readonly hi: {
@@ -255,7 +258,9 @@ export declare const translations: {
             readonly elevationUnit: "मीटर";
             readonly languageOverride: "भाषा अधिरोपण";
             readonly useHASetting: "HA सेटिंग का उपयोग करें";
+            readonly showTitle: "शीर्षक दिखाएँ";
             readonly showSun: "सूर्य दिखाएँ";
+            readonly showMoonPhase: "चंद्रमा की अवस्था दिखाएँ";
             readonly showBelowHorizon: "क्षितिज के नीचे वस्तुएँ दिखाएँ";
             readonly showConfiguration: "कॉन्फ़िगरेशन दिखाएँ";
             readonly showEclipses: "ग्रहण दिखाएँ";
@@ -279,6 +284,7 @@ export declare const translations: {
             readonly fr: "फ़्रेंच";
             readonly it: "इतालवी";
             readonly de: "जर्मन";
+            readonly cs: "चेक";
         };
     };
     readonly fr: {
@@ -395,7 +401,9 @@ export declare const translations: {
             readonly elevationUnit: "mètres";
             readonly languageOverride: "Remplacement de la langue";
             readonly useHASetting: "Utiliser le paramètre HA";
+            readonly showTitle: "Afficher le titre";
             readonly showSun: "Afficher le Soleil";
+            readonly showMoonPhase: "Afficher la phase lunaire";
             readonly showBelowHorizon: "Afficher les objets sous l'horizon";
             readonly showConfiguration: "Afficher la configuration";
             readonly showEclipses: "Afficher les éclipses";
@@ -419,6 +427,7 @@ export declare const translations: {
             readonly fr: "Français";
             readonly it: "Italien";
             readonly de: "Allemand";
+            readonly cs: "Tchèque";
         };
     };
     readonly it: {
@@ -535,7 +544,9 @@ export declare const translations: {
             readonly elevationUnit: "metri";
             readonly languageOverride: "Sovrascrivi lingua";
             readonly useHASetting: "Usa impostazioni HA";
+            readonly showTitle: "Mostra titolo";
             readonly showSun: "Mostra Sole";
+            readonly showMoonPhase: "Mostra fase lunare";
             readonly showBelowHorizon: "Mostra oggetti sotto l'orizzonte";
             readonly showConfiguration: "Mostra configurazione";
             readonly showEclipses: "Mostra eclissi";
@@ -559,6 +570,7 @@ export declare const translations: {
             readonly fr: "Francese";
             readonly it: "Italiano";
             readonly de: "Tedesco";
+            readonly cs: "Ceco";
         };
     };
     readonly de: {
@@ -675,7 +687,9 @@ export declare const translations: {
             readonly elevationUnit: "Meter";
             readonly languageOverride: "Sprache überschreiben";
             readonly useHASetting: "HA-Einstellung verwenden";
+            readonly showTitle: "Titel anzeigen";
             readonly showSun: "Sonne anzeigen";
+            readonly showMoonPhase: "Mondphase anzeigen";
             readonly showBelowHorizon: "Objekte unter dem Horizont anzeigen";
             readonly showConfiguration: "Konfiguration anzeigen";
             readonly showEclipses: "Finsternisse anzeigen";
@@ -699,6 +713,150 @@ export declare const translations: {
             readonly fr: "Französisch";
             readonly it: "Italienisch";
             readonly de: "Deutsch";
+            readonly cs: "Tschechisch";
+        };
+    };
+    readonly cs: {
+        readonly card: {
+            readonly title: "Obloha dnes večer";
+            readonly latitude: "Zeměpisná šířka";
+            readonly longitude: "Zeměpisná délka";
+            readonly elevation: "Nadmořská výška";
+            readonly moonPhase: "Fáze Měsíce";
+            readonly visible: "Viditelné";
+            readonly duration: "Trvání";
+            readonly altitude: "Výška nad obzorem";
+            readonly nakedEye: "Pouhým okem";
+            readonly binocular: "Binokl";
+            readonly telescope: "Dalekohled";
+            readonly upcomingEvents: "Nadcházející události";
+            readonly eclipses: "Zatmění";
+            readonly meteorShowers: "Meteorické roje";
+            readonly celestialEvents: "Nebeské události";
+            readonly eclipseObscuration: "Zastínění";
+            readonly eclipsePeak: "Maximum";
+            readonly eclipseCurrent: "Právě probíhá";
+            readonly visibility: "Viditelné";
+            readonly morning: "Ráno";
+            readonly evening: "Večer";
+            readonly distance: "Vzdálenost";
+            readonly zhr: "ZHR";
+            readonly peakDate: "Datum maxima";
+            readonly active: "Právě aktivní";
+            readonly solarSystem: "Sluneční soustava";
+            readonly status: "Stav";
+            readonly peaksIn: "Vrchol za {days} dní";
+            readonly radiantAboveHorizon: "{deg}° nad obzorem";
+            readonly radiantBelowHorizon: "Dnes večer pod obzorem";
+            readonly elongation: "Elongace";
+            readonly date: "Datum";
+            readonly dayLength: "Délka dne";
+            readonly equalDayNight: "Den a noc jsou stejně dlouhé";
+            readonly longestDay: "Nejdelší den v roce";
+            readonly shortestDay: "Nejkratší den v roce";
+            readonly visibleAllNight: "Viditelné celou noc";
+            readonly eventEmpty: "Žádné nadcházející události";
+            readonly scrollTabsLeft: "Posunout karty doleva";
+            readonly scrollTabsRight: "Posunout karty doprava";
+            readonly iconCredit: "Ikony – planeta, zatmění, hvězdy a meteor od {icons8}";
+        };
+        readonly eclipseKinds: {
+            readonly penumbral: "Polostínové";
+            readonly partial: "Částečné";
+            readonly annular: "Prstencové";
+            readonly total: "Úplné";
+        };
+        readonly eclipseTypes: {
+            readonly lunar: "Zatmění Měsíce";
+            readonly solar: "Zatmění Slunce";
+        };
+        readonly events: {
+            readonly equinox: "Rovnodennost";
+            readonly solstice: "Slunovrat";
+            readonly opposition: "Opozice";
+            readonly greatestElongation: "Největší elongace";
+            readonly supermoon: "Superměsíc";
+        };
+        readonly showers: {
+            readonly Quadrantids: "Kvadrantidy";
+            readonly Lyrids: "Lyridy";
+            readonly "Eta Aquariids": "Eta Aquaridy";
+            readonly "Alpha Capricornids": "Alfa Kaprikornidy";
+            readonly "Southern Delta Aquariids": "Jižní Delta Aquaridy";
+            readonly Perseids: "Perseidy";
+            readonly Draconids: "Drakonidy";
+            readonly "Southern Taurids": "Jižní Tauridy";
+            readonly Orionids: "Orionidy";
+            readonly "Northern Taurids": "Severní Tauridy";
+            readonly Leonids: "Leonidy";
+            readonly Geminids: "Geminidy";
+            readonly Ursids: "Ursidy";
+        };
+        readonly objects: {
+            readonly Sun: "Slunce";
+            readonly Moon: "Měsíc";
+            readonly Mercury: "Merkur";
+            readonly Venus: "Venuše";
+            readonly Mars: "Mars";
+            readonly Jupiter: "Jupiter";
+            readonly Saturn: "Saturn";
+            readonly Uranus: "Uran";
+            readonly Neptune: "Neptun";
+            readonly Pluto: "Pluto";
+        };
+        readonly moonPhases: {
+            readonly "New Moon": "Nov";
+            readonly "Waxing Crescent": "Dorůstající srpek";
+            readonly "First Quarter": "První čtvrť";
+            readonly "Waxing Gibbous": "Dorůstající měsíc";
+            readonly "Full Moon": "Úplněk";
+            readonly "Waning Gibbous": "Couvající měsíc";
+            readonly "Last Quarter": "Poslední čtvrť";
+            readonly "Waning Crescent": "Couvající srpek";
+        };
+        readonly types: {
+            readonly Star: "Hvězda";
+            readonly Planet: "Planeta";
+            readonly Moon: "Měsíc";
+        };
+        readonly time: {
+            readonly h: "h";
+            readonly m: "min";
+        };
+        readonly editor: {
+            readonly latitude: "Zeměpisná šířka";
+            readonly longitude: "Zeměpisná délka";
+            readonly elevation: "Nadmořská výška";
+            readonly elevationUnit: "metry";
+            readonly languageOverride: "Přepsat jazyk";
+            readonly useHASetting: "Použít nastavení HA";
+            readonly showTitle: "Zobrazit název";
+            readonly showSun: "Zobrazit Slunce";
+            readonly showMoonPhase: "Zobrazit fázi Měsíce";
+            readonly showBelowHorizon: "Zobrazit objekty pod obzorem";
+            readonly showConfiguration: "Zobrazit konfiguraci";
+            readonly showEclipses: "Zobrazit zatmění";
+            readonly showMeteorShowers: "Zobrazit meteorické roje";
+            readonly showCelestialEvents: "Zobrazit nebeské události";
+            readonly colorCustomization: "Přizpůsobení barev";
+            readonly cardBackground: "Pozadí karty";
+            readonly cardTitle: "Název karty";
+            readonly objectBackground: "Pozadí objektu";
+            readonly objectName: "Název objektu";
+            readonly objectData: "Data objektu";
+            readonly objectType: "Typ objektu";
+            readonly reset: "Obnovit";
+            readonly optional: "volitelné";
+            readonly yes: "Ano";
+            readonly no: "Ne";
+        };
+        readonly languages: {
+            readonly en: "Angličtina";
+            readonly hi: "Hindština";
+            readonly fr: "Francouzština";
+            readonly it: "Italština";
+            readonly de: "Němčina";
+            readonly cs: "Čeština";
         };
     };
 };

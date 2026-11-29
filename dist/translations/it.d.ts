@@ -138,5 +138,6 @@ export declare const it: {
         readonly fr: "Francese";
         readonly it: "Italiano";
         readonly de: "Tedesco";
+        readonly cs: "Ceco";
     };
 };

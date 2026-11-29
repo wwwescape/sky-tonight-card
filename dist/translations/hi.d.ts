@@ -138,5 +138,6 @@ export declare const hi: {
         readonly fr: "फ़्रेंच";
         readonly it: "इतालवी";
         readonly de: "जर्मन";
+        readonly cs: "चेक";
     };
 };
